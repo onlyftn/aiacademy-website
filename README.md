@@ -1,34 +1,63 @@
-# CI Academy Website
+# AI Academy Corporate Website
 
-Responsive React + Vite implementation based on the supplied Figma screenshots.
+## Project Overview
 
-## Pages
+A corporate website developed for AI Academy, an education and training company in Malaysia. The website provides an online platform for introducing the company, promoting training programmes and presenting information to prospective students.
 
-- `/`
-- `/about-company`
-- `/coursetraining`
-- `/contact-us`
-- `/registration`
+## Project Duration
 
-## Run locally
+August 2026 – October 2026
 
-1. Install Node.js (LTS).
-2. Open a terminal in this project folder.
-3. Run:
+## Technologies Used
+
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Node.js
+- npm
+- Git and GitHub
+
+## Project Objectives
+
+- Establish a professional online presence.
+- Present available training programmes.
+- Improve accessibility to company information.
+- Support digital marketing and student engagement.
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/onlyftn/aiacademy-website.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd aiacademy-website
+```
+
+Install dependencies:
 
 ```bash
 npm install
-npm run dev
 ```
 
-4. Open the local URL shown by Vite, normally `http://localhost:5173`.
+Check available development commands:
 
-## Replace the placeholder images
+```bash
+npm run
+```
 
-The current project contains simple SVG placeholders in `public/images/`.
+## Developer
 
-Export your real Figma images/logos as SVG or PNG and replace the corresponding files while keeping the same filenames, or update the paths in `src/App.jsx`.
+Fatin Nurfarahanani Zulhelmi
 
-## Responsive design
+Computer Science | Software Quality
+Universiti Teknologi PETRONAS
 
-The CSS includes desktop, tablet and mobile breakpoints. The navigation becomes a mobile menu below 700px, grids collapse into one column, and registration/course cards become touch-friendly.
+## Copyright
+
+All company branding and proprietary content remain the property of their respective owners.
