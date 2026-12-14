@@ -1,0 +1,2039 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root{
+  --ink:#161616;
+  --muted:#6d6d6d;
+  --line:#dedede;
+  --soft:#f4f4f2;
+  --white:#fff;
+  --radius:10px;
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+button,input,textarea{font:inherit}
+.container{width:min(calc(100% - 40px),var(--max));margin:auto}
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid #eee;backdrop-filter:blur(10px)}
+.nav-wrap{height:74px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.brand{
+  display:flex;
+  align-items:center;
+  gap:0px;
+  text-decoration:none;
+  color:#111;
+}
+
+.brand img{
+  width:55px;
+  height:55px;
+  object-fit:contain;
+  display:block;
+}
+
+.brand-text{
+  font-size:30px;
+  font-weight:800;
+  line-height:1;
+  transform:translateY(3px);
+}
+.main-nav{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:500}
+.main-nav a{padding:8px 0;position:relative}
+.main-nav a.active:after{content:"";height:2px;background:var(--ink);position:absolute;left:0;right:0;bottom:1px}
+.nav-search{border:1px solid #ddd;border-radius:5px;padding:7px 26px!important;font-size:11px;color:#777}
+.nav-register{background:var(--ink);color:#fff!important;padding:9px 16px!important;border-radius:5px}
+.menu-toggle{display:none;border:0;background:none;width:38px;height:38px;padding:8px}
+.menu-toggle span{display:block;height:2px;background:#111;margin:5px 0}
+
+/* ==============================
+   HEADER SEARCH
+============================== */
+
+.nav-wrap{
+  position:relative;
+}
+
+.nav-search{
+  border:1px solid #ddd;
+  border-radius:5px;
+  padding:7px 26px;
+  font-size:11px;
+  color:#777;
+  background:#fff;
+  cursor:pointer;
+  font-family:inherit;
+}
+
+.nav-search:hover{
+  border-color:#999;
+  color:#111;
+}
+
+
+/* SEARCH POPUP */
+
+.header-search-panel{
+  position:absolute;
+  top:68px;
+  right:0;
+
+  width:340px;
+
+  background:#fff;
+  border:1px solid #ddd;
+  border-radius:8px;
+
+  padding:12px;
+
+  box-shadow:0 12px 30px rgba(0,0,0,.12);
+
+  z-index:100;
+}
+
+
+/* SEARCH INPUT */
+
+.header-search-panel input{
+  display:block;
+  width:100%;
+  height:42px;
+
+  margin:0;
+  padding:10px 12px;
+
+  border:1px solid #ddd;
+  border-radius:6px;
+
+  box-sizing:border-box;
+
+  background:#fff;
+
+  font-size:13px;
+  font-family:inherit;
+
+  outline:none;
+}
+
+.header-search-panel input:focus{
+  border-color:#777;
+}
+
+
+/* RESULTS */
+
+.header-search-results{
+  margin-top:8px;
+  max-height:300px;
+  overflow-y:auto;
+}
+
+.header-search-result{
+  display:flex;
+  flex-direction:column;
+  gap:2px;
+
+  padding:10px 8px;
+
+  border-radius:5px;
+
+  text-decoration:none;
+  color:#111;
+}
+
+.header-search-result:hover{
+  background:#f4f4f4;
+}
+
+.header-search-result strong{
+  font-size:13px;
+  line-height:1.3;
+}
+
+.header-search-result span{
+  font-size:11px;
+  color:#888;
+}
+
+.header-search-empty{
+  padding:12px 8px;
+
+  font-size:12px;
+  color:#777;
+
+  text-align:center;
+}
+
+.hero {
+  background: #fff;
+  padding: 40px 0 80px;
+}
+
+/* Hero layout: image first, wording underneath */
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.hero .container {
+  width: min(calc(100% - 80px), 1380px);
+  margin: 0 auto;
+}
+
+/* HERO IMAGE */
+.hero-visual {
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 45px;
+}
+
+.hero-visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* HERO WORDING */
+.hero-copy {
+  width: 100%;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.eyebrow {
+  font-size: 14px;
+  letter-spacing: .14em;
+  font-weight: 700;
+  color: #777;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 5vw, 68px);
+  line-height: 1.05;
+  margin: 16px 0 22px;
+  letter-spacing: -.045em;
+}
+
+.hero h1 span {
+  display: inline;
+}
+
+.hero p {
+  font-size: 16px;
+  color: var(--muted);
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+/* HERO BUTTONS */
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid transparent;border-radius:5px;padding:11px 19px;font-size:12px;font-weight:700;cursor:pointer;transition:.2s}
+.btn-dark{background:#111;color:#fff}
+.btn-dark:hover{transform:translateY(-1px);opacity:.9}
+.btn-light{background:#fff;border-color:#ccc}
+.btn-outline{background:#fff;border-color:#222}
+.full{width:100%}
+.center{text-align:center;margin-top:32px}
+
+.section{padding:85px 0}
+.section.soft{background:var(--soft)}
+.section-title{margin-bottom:38px;max-width:700px}
+.section-title h2{font-size:clamp(28px,3vw,40px);line-height:1.15;letter-spacing:-.03em;margin:7px 0 10px}
+.section-title p{color:var(--muted);margin:0}
+
+/* Certification section spacing */
+.certification-section .container{
+  width:min(calc(100% - 120px),1440px);
+  margin:0 auto;
+}
+
+.cert-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:18px;
+  margin-bottom:60px;
+}
+
+.cert-card,.feature-mini,.value-card,.corporate-card{
+  border:1px solid var(--line);
+  border-radius:8px;
+  background:#fff;
+  padding:24px;
+}
+
+.cert-logo{
+  height:55px;
+  display:grid;
+  place-items:center;
+  border:1px solid #ccc;
+  border-radius:6px;
+  font-weight:800;
+  font-size:18px;
+  margin-bottom:20px;
+}
+
+.cert-card h3,.feature-mini h3,.value-card h3,.corporate-card h3{
+  font-size:15px;
+  line-height:1.35;
+  margin:0 0 8px;
+}
+
+.cert-card p,.feature-mini p,.value-card p,.corporate-card p{
+  font-size:12px;
+  color:var(--muted);
+  margin:0;
+}
+
+.four-col{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:18px;
+}
+
+.feature-icon{
+  width:45px;
+  height:45px;
+  border-radius:6px;
+  background:#111;
+  color:#fff;
+  display:grid;
+  place-items:center;
+  font-size:12px;
+  font-weight:700;
+  margin-bottom:20px;
+}
+
+/* BUILDING FUTURE-READY PROFESSIONALS */
+
+.future-section{
+  background:#fff;
+  padding:70px 0 90px;
+}
+
+.future-section h2{
+  font-size:clamp(28px,3vw,40px);
+  line-height:1.15;
+  letter-spacing:-.03em;
+  margin:0 0 48px;
+}
+
+.future-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:18px;
+}
+
+.future-item{
+  border-top:1px solid var(--line);
+  padding-top:18px;
+}
+
+.future-item h3{
+  font-size:15px;
+  line-height:1.35;
+  margin:0 0 8px;
+}
+
+.future-item p{
+  font-size:12px;
+  line-height:1.45;
+  color:var(--muted);
+  margin:0;
+}
+
+/* PROFESSIONALLY ENDORSED TRAINING */
+
+.endorsed-section{
+  background:#fff;
+  padding:70px 0 90px;
+}
+
+.endorsed-section h2{
+  font-size:clamp(28px,3vw,40px);
+  line-height:1.15;
+  letter-spacing:-.03em;
+  margin:0 0 25px;
+}
+
+.endorsed-intro{
+  max-width:1050px;
+  font-size:14px;
+  line-height:1.6;
+  color:var(--muted);
+  margin:0 0 50px;
+}
+
+.endorsed-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:28px;
+}
+
+.endorsed-card{
+  background:#f4f4f2;
+  border-radius:12px;
+  padding:28px 28px 0;
+  min-height:370px;
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+}
+
+.endorsed-card h3{
+  font-size:17px;
+  line-height:1.3;
+  text-align:center;
+  margin:0 0 12px;
+}
+
+.endorsed-card p{
+  font-size:12px;
+  line-height:1.5;
+  color:var(--muted);
+  text-align:justify;
+  margin:0 0 25px;
+}
+
+.endorsed-image{
+  margin-top:auto;
+  display:flex;
+  justify-content:center;
+  align-items:flex-end;
+}
+
+.endorsed-image img{
+  width:75%;
+  max-width:240px;
+  height:auto;
+  display:block;
+}
+
+/* HOME COURSES SECTION */
+
+.home-courses-section{
+  background:#fff;
+  padding:70px 0 100px;
+}
+
+.home-courses-title{
+  text-align:center;
+  font-size:32px;
+  line-height:1;
+  font-weight:800;
+  margin:0 0 45px;
+  letter-spacing:-.03em;
+}
+
+.home-courses-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  column-gap:40px;
+  row-gap:90px;
+  max-width:1000px;
+  margin:0 auto;
+}
+
+.home-course-item{
+  display:block;
+}
+
+.home-course-item img{
+  width:100%;
+  aspect-ratio:4 / 3;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+.home-course-item h3{
+  font-size:15px;
+  font-weight:800;
+  color:#777;
+  margin:14px 0 0;
+  line-height:1.3;
+}
+
+/* ACCREDITED & TRUSTED BY */
+
+.trusted-section{
+  background:#fff;
+  padding:45px 0 55px;
+}
+
+.trusted-title{
+  text-align:center;
+  font-size:14px;
+  color:#777;
+  margin:0 0 30px;
+}
+
+.trusted-logo-image{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.trusted-logo-image img{
+  display:block;
+  width:100%;
+  max-width:1000px;
+  height:auto;
+  object-fit:contain;
+}
+
+/* ==============================
+   COURSES PAGE
+============================== */
+
+/* COURSES TITLE */
+
+.courses-page-heading{
+  background:#fff;
+  padding:45px 0 40px;
+}
+
+.courses-page-heading h1{
+  font-size:48px;
+  line-height:1;
+  font-weight:800;
+  letter-spacing:-.035em;
+  margin:0;
+}
+
+
+/* ==============================
+   COURSE DETAIL SECTION
+============================== */
+
+.course-detail-section{
+  background:#f3f3f3;
+  padding:55px 0 65px;
+
+  width:100vw;
+  margin-left:calc(50% - 50vw);
+  margin-right:calc(50% - 50vw);
+}
+
+.course-detail-grid{
+  display:grid;
+  grid-template-columns:1fr 1.15fr;
+  gap:70px;
+  align-items:center;
+}
+
+
+/* LEFT SIDE */
+
+.course-detail-content h2{
+  font-size:28px;
+  line-height:1.15;
+  font-weight:800;
+  letter-spacing:-.02em;
+  margin:0 0 20px;
+}
+
+.course-detail-text{
+  max-width:570px;
+  color:#707070;
+}
+
+.course-detail-text p{
+  font-size:14px;
+  line-height:1.45;
+  margin:0 0 20px;
+}
+
+.course-detail-text strong{
+  font-weight:700;
+}
+
+.course-detail-content .btn{
+  margin-top:0;
+}
+
+
+/* RIGHT SIDE IMAGE */
+
+.course-detail-image{
+  width:100%;
+  border-radius:10px;
+  overflow:hidden;
+}
+
+.course-detail-image img{
+  display:block;
+  width:100%;
+  height:100%;
+  max-height:430px;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+/* ALTERNATING COURSE SECTION */
+
+.course-detail-reverse{
+  background:#fff;
+}
+
+.course-detail-reverse .course-detail-grid{
+  grid-template-columns:1.15fr 1fr;
+}
+
+/* ==============================
+   CORPORATE CLAIMABLE COURSES
+============================== */
+
+.corporate-courses-section{
+  background:#fff;
+  padding:70px 0 100px;
+}
+
+.corporate-courses-title{
+  font-size:38px;
+  line-height:1.1;
+  font-weight:800;
+  letter-spacing:-.03em;
+  margin:0 0 45px;
+}
+
+.corporate-courses-grid{
+  display:grid;
+  grid-template-columns:repeat(2, 1fr);
+  gap:80px 35px;
+}
+
+.corporate-course-card{
+  border:1px solid #e1e1e1;
+  border-radius:10px;
+  background:#fff;
+  padding:28px 22px;
+  min-height:300px;
+  display:flex;
+  flex-direction:column;
+  box-shadow:0 3px 8px rgba(0,0,0,.04);
+}
+
+.corporate-logo{
+  height:135px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin-bottom:20px;
+}
+
+.corporate-logo img{
+  display:block;
+  max-width:170px;
+  max-height:130px;
+  width:auto;
+  height:auto;
+  object-fit:contain;
+}
+
+.corporate-course-card h3{
+  font-size:17px;
+  line-height:1.3;
+  font-weight:700;
+  margin:0 0 10px;
+}
+
+.corporate-course-card p{
+  font-size:13px;
+  line-height:1.45;
+  color:var(--muted);
+  margin:0 0 20px;
+}
+
+.corporate-contact{
+  margin-top:auto;
+  color:#111;
+  font-size:13px;
+  font-weight:600;
+  text-decoration:underline;
+}
+
+.course-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.course-card{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fff}
+.course-image{aspect-ratio:1.7;background:#eee;overflow:hidden}
+.course-image img{width:100%;height:100%;object-fit:cover}
+.course-body{padding:20px}
+.tag{font-size:9px;text-transform:uppercase;letter-spacing:.12em;font-weight:700;color:#777}
+.course-body h3{font-size:17px;margin:6px 0}
+.course-body p{font-size:12px;color:var(--muted);margin:0 0 14px}
+.text-link{font-size:12px;font-weight:700}
+
+/* ==============================
+   ABOUT US - HISTORY SECTION
+============================== */
+
+.about-page{
+  background:#fff;
+}
+
+.about-page-title{
+  font-size:42px;
+  line-height:1.1;
+  font-weight:800;
+  margin:55px 0 25px;
+  letter-spacing:-.035em;
+}
+
+.about-history-section{
+  background:#f4f4f4;
+  padding:65px 0;
+}
+
+.about-history-grid{
+  display:grid;
+  grid-template-columns:1.25fr .85fr;
+  gap:55px;
+  align-items:center;
+}
+
+.about-history-image{
+  width:100%;
+  overflow:hidden;
+  border-radius:8px;
+}
+
+.about-history-image img{
+  display:block;
+  width:100%;
+  height:auto;
+  object-fit:cover;
+}
+
+.about-history-content h2{
+  font-size:28px;
+  line-height:1.2;
+  font-weight:800;
+  margin:0 0 25px;
+  letter-spacing:-.025em;
+}
+
+.about-history-content p{
+  font-size:14px;
+  line-height:1.65;
+  color:var(--muted);
+  margin:0 0 20px;
+  text-align:justify;
+}
+
+/* ==============================
+   ABOUT US - VISION & MISSION
+============================== */
+
+.vision-mission-section{
+  background:#fff;
+  padding:55px 0 90px;
+}
+
+.vision-block,
+.mission-block{
+  margin-bottom:28px;
+}
+
+.vision-block h3,
+.mission-block h3{
+  font-size:18px;
+  font-weight:800;
+  margin:0 0 10px;
+}
+
+.vision-block p,
+.mission-block p{
+  font-size:13px;
+  line-height:1.5;
+  color:var(--muted);
+  margin:0;
+  max-width:100%;
+}
+
+.about-gallery{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+  margin-top:45px;
+}
+
+.about-gallery img{
+  width:100%;
+  aspect-ratio:1.1 / 1;
+  object-fit:cover;
+  border-radius:9px;
+}
+
+/* ==============================
+   ABOUT US - OUR VALUES
+============================== */
+
+.values-section{
+  background:#fff;
+  padding:80px 0 100px;
+}
+
+.values-layout{
+  display:grid;
+  grid-template-columns:1fr 1.2fr;
+  gap:80px;
+  align-items:center;
+}
+
+.values-title h2{
+  font-size:clamp(34px,4vw,50px);
+  line-height:1.1;
+  font-weight:800;
+  margin:0;
+  letter-spacing:-.035em;
+  text-align:center;
+}
+
+.values-list{
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+}
+
+.value-item{
+  background:#f2f2f2;
+  border-radius:14px;
+  padding:22px 25px;
+}
+
+.value-heading{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin-bottom:10px;
+}
+
+.value-heading h3{
+  font-size:18px;
+  line-height:1.2;
+  font-weight:700;
+  margin:0;
+}
+
+.value-item p{
+  font-size:14px;
+  line-height:1.5;
+  color:var(--muted);
+  margin:0;
+}
+
+.value-icon{
+  display:inline-block;
+  width:14px;
+  height:14px;
+  background:#999;
+  flex-shrink:0;
+}
+
+.value-icon.circle{
+  border-radius:50%;
+}
+
+.value-icon.diamond{
+  transform:rotate(45deg);
+  width:13px;
+  height:13px;
+}
+
+.value-icon.triangle{
+  width:0;
+  height:0;
+  background:transparent;
+  border-left:7px solid transparent;
+  border-right:7px solid transparent;
+  border-bottom:13px solid #999;
+}
+
+/* ==============================
+   ABOUT US - ACCREDITED AUTHORITIES
+============================== */
+
+.about-accredited-section{
+  background:#fff;
+  padding:55px 0 60px;
+  border-bottom:1px solid #eee;
+}
+
+.about-accredited-title{
+  text-align:center;
+  font-size:14px;
+  font-weight:500;
+  color:#777;
+  margin:0 0 35px;
+}
+
+.about-accredited-logos{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.about-accredited-logos img{
+  display:block;
+  width:100%;
+  max-width:850px;
+  height:auto;
+  object-fit:contain;
+}
+
+/* CONTACT PAGE MOBILE */
+
+.contact-page-section{
+  padding:40px 0 60px;
+}
+
+.contact-page-title{
+  font-size:28px;
+  margin-bottom:30px;
+}
+
+.contact-page-grid{
+  display:grid;
+  grid-template-columns:1.15fr .9fr;
+  gap:70px;
+  align-items:start;
+}
+
+.contact-name-row{
+  grid-template-columns:1fr;
+  gap:0;
+}
+
+.contact-submit{
+  width:100%;
+  height:40px;
+  background:#000;
+  color:#fff;
+  border:none;
+  border-radius:5px;
+
+  font-size:12px;
+  font-weight:500;
+  text-align:center;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  padding:0;
+  margin-top:15px;
+  cursor:pointer;
+
+  font-family:inherit;
+}
+
+/* WHATSAPP CONTACT BOX */
+
+.contact-whatsapp-card{
+  background:#f5f5f5;
+  height:320px;
+  width:100%;
+  padding:38px 20px;
+
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:flex-start;
+
+  box-sizing:border-box;
+}
+
+.contact-whatsapp-card h2{
+  margin:0;
+  font-size:20px;
+  line-height:1.2;
+  font-weight:700;
+  text-align:center;
+}
+
+.contact-whatsapp-link{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin-top:28px;
+}
+
+.contact-whatsapp-link img{
+  display:block;
+  width:58px;
+  height:58px;
+  object-fit:contain;
+}
+
+/* ==============================
+   CONTACT LOCATION
+============================== */
+
+.contact-location-section{
+  background:#f3f3f3;
+  padding:55px 0 65px;
+}
+
+.contact-location-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:70px;
+  align-items:center;
+}
+
+/* LEFT SIDE */
+
+.contact-location-info h2{
+  font-size:30px;
+  line-height:1.15;
+  font-weight:800;
+  letter-spacing:-.02em;
+  margin:0 0 18px;
+}
+
+.contact-location-info p{
+  font-size:14px;
+  line-height:1.5;
+  color:#777;
+  margin:0 0 28px;
+}
+
+/* DIRECTION BUTTON */
+
+.direction-btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  background:#000;
+  color:#fff;
+  font-size:12px;
+  font-weight:600;
+  text-decoration:none;
+  padding:11px 15px;
+  border-radius:6px;
+}
+
+.direction-btn:hover{
+  background:#222;
+}
+
+/* MAP */
+
+.contact-location-map{
+  width:100%;
+}
+
+.contact-location-map a{
+  display:block;
+  width:100%;
+  cursor:pointer;
+  text-decoration:none;
+}
+
+.contact-location-map img{
+  display:block;
+  width:100%;
+  height:320px;
+  object-fit:cover;
+}
+
+/* ==============================
+   CONTACT BRANCHES
+============================== */
+
+.branches-section{
+  background:#fff;
+  padding:55px 0 90px;
+}
+
+.branches-grid{
+  display:grid;
+  grid-template-columns:repeat(2, 1fr);
+  gap:65px;
+}
+
+.branch-card{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+}
+
+.branch-card h2{
+  font-size:30px;
+  line-height:1.15;
+  font-weight:800;
+  letter-spacing:-.02em;
+  margin:0 0 18px;
+}
+
+.branch-card p{
+  font-size:14px;
+  line-height:1.5;
+  color:#777;
+  margin:0 0 28px;
+  min-height:45px;
+}
+
+.branch-card .direction-btn{
+  margin-bottom:45px;
+}
+
+.branch-map{
+  width:100%;
+}
+
+.branch-map a{
+  display:block;
+  width:100%;
+  cursor:pointer;
+}
+
+.branch-map img{
+  display:block;
+  width:100%;
+  height:300px;
+  object-fit:cover;
+}
+
+/* ==============================
+   REGISTRATION PAGE
+============================== */
+
+.registration-page-section{
+  background:#fff;
+  padding:55px 0 90px;
+}
+
+.registration-page-title{
+  text-align:center;
+  font-size:42px;
+  line-height:1.1;
+  font-weight:800;
+  margin:0 0 65px;
+}
+
+.registration-page-form{
+  max-width:100%;
+}
+
+.registration-block{
+  margin-bottom:55px;
+}
+
+.registration-block h2{
+  font-size:24px;
+  line-height:1.2;
+  font-weight:800;
+  margin:0 0 28px;
+}
+
+.registration-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:24px 70px;
+}
+
+.registration-page-form label{
+  display:block;
+  font-size:12px;
+  font-weight:600;
+}
+
+.registration-page-form input,
+.registration-page-form select,
+.registration-page-form textarea{
+  width:100%;
+  border:1px solid #ddd;
+  border-radius:6px;
+  padding:13px 14px;
+  margin-top:7px;
+  font-size:13px;
+  background:#fff;
+  outline:none;
+}
+
+.registration-page-form input:focus,
+.registration-page-form select:focus,
+.registration-page-form textarea:focus{
+  border-color:#777;
+}
+
+.registration-full-field{
+  display:block;
+  margin-bottom:28px;
+}
+
+.registration-full-field textarea{
+  resize:vertical;
+}
+
+/* ==============================
+   REGISTRATION PAGE
+============================== */
+
+.registration-page-section{
+  background:#fff;
+  padding:55px 0 90px;
+}
+
+.registration-page-title{
+  text-align:center;
+  font-size:42px;
+  line-height:1.1;
+  font-weight:800;
+  margin:0 0 65px;
+  letter-spacing:-.03em;
+}
+
+.registration-page-form{
+  width:100%;
+  max-width:100%;
+}
+
+.registration-block{
+  margin-bottom:55px;
+}
+
+.registration-block h2{
+  font-size:24px;
+  line-height:1.2;
+  font-weight:800;
+  margin:0 0 28px;
+}
+
+.registration-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:24px 70px;
+}
+
+.registration-page-form label{
+  display:block;
+  font-size:12px;
+  font-weight:600;
+}
+
+.registration-page-form input,
+.registration-page-form select,
+.registration-page-form textarea{
+  width:100%;
+  border:1px solid #ddd;
+  border-radius:6px;
+  padding:13px 14px;
+  margin-top:7px;
+  font-size:13px;
+  background:#fff;
+  outline:none;
+  box-sizing:border-box;
+  font-family:inherit;
+}
+
+.registration-page-form input:focus,
+.registration-page-form select:focus,
+.registration-page-form textarea:focus{
+  border-color:#777;
+}
+
+.registration-page-form select{
+  appearance:auto;
+}
+
+.registration-page-form textarea{
+  resize:vertical;
+}
+
+.registration-full-field{
+  display:block;
+  margin-bottom:28px;
+}
+
+
+/* ==============================
+   CHOOSE YOUR COURSE
+============================== */
+
+.registration-courses{
+  background:#f3f3f3;
+  margin-top:20px;
+  padding:45px 55px 55px;
+  box-sizing:border-box;
+}
+
+.registration-courses h2{
+  font-size:24px;
+  line-height:1.2;
+  font-weight:800;
+  margin:0 0 50px;
+}
+
+.registration-course-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  column-gap:65px;
+  row-gap:70px;
+}
+
+.registration-course-card{
+  min-width:0;
+}
+
+.registration-course-card > img{
+  display:block;
+  width:100%;
+  height:310px;
+  object-fit:cover;
+  margin-bottom:18px;
+}
+
+.registration-course-card h3{
+  font-size:18px;
+  line-height:1.25;
+  font-weight:700;
+  margin:0 0 7px;
+}
+
+.registration-certification{
+  color:#999;
+  font-size:17px;
+  line-height:1.3;
+  margin:0 0 8px;
+}
+
+.intake-label{
+  color:#999;
+  font-size:16px;
+  line-height:1.3;
+  margin:0 0 5px;
+}
+
+
+/* MONTH + YEAR */
+
+.intake-selects{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:8px;
+}
+
+.registration-page-form .intake-selects select{
+  width:100%;
+  height:28px;
+  padding:2px 7px;
+  margin:0;
+  font-size:12px;
+  border:1px solid #ccc;
+  border-radius:6px;
+  box-sizing:border-box;
+}
+
+
+/* SELECT COURSE */
+
+.registration-page-form .course-checkbox{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  margin-top:17px;
+  font-size:14px;
+  font-weight:400;
+  color:#555;
+}
+
+.registration-page-form .course-checkbox input{
+  width:14px;
+  height:14px;
+  margin:0;
+  padding:0;
+}
+
+
+/* AVAILABILITY NOTICE */
+
+.intake-notice{
+  width:82%;
+  margin:55px auto 18px;
+  padding:8px 12px;
+  background:#cfcfcf;
+  text-align:center;
+  font-size:13px;
+  line-height:1.2;
+  color:#111;
+  box-sizing:border-box;
+}
+
+
+/* TERMS */
+
+.registration-page-form .registration-terms{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:7px;
+  margin:0 0 20px;
+  font-size:13px;
+  font-weight:400;
+  color:#555;
+}
+
+.registration-page-form .registration-terms input{
+  width:13px;
+  height:13px;
+  margin:0;
+  padding:0;
+}
+
+
+/* REGISTER BUTTON */
+
+.registration-submit{
+  display:block;
+  width:39%;
+  height:38px;
+  margin:0 auto;
+  border:0;
+  border-radius:6px;
+  background:#000;
+  color:#fff;
+  font-size:13px;
+  font-weight:600;
+  font-family:inherit;
+  cursor:pointer;
+}
+
+.registration-submit:hover{
+  background:#222;
+}
+
+
+/* SUCCESS MESSAGE */
+
+.registration-page-form .success{
+  width:82%;
+  margin:18px auto 0;
+  padding:12px 15px;
+  border-radius:6px;
+  background:#eaf6ed;
+  font-size:13px;
+  text-align:center;
+  box-sizing:border-box;
+}
+
+
+.page-hero{padding:60px 0 45px;background:#f5f5f3;border-bottom:1px solid #e7e7e7}
+.page-hero h1{font-size:clamp(36px,5vw,58px);letter-spacing:-.04em;line-height:1;margin:8px 0}
+.page-hero p{color:#777;font-size:12px;margin:0}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.split h2{font-size:34px;line-height:1.15;letter-spacing:-.03em;margin:10px 0 16px}
+.split p{color:var(--muted);font-size:14px}
+.image-panel{background:#eee;border-radius:9px;overflow:hidden}
+.image-panel img{width:100%;height:100%;object-fit:cover}
+.values-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.value-card{padding:30px}
+
+.course-list{display:flex;flex-direction:column;gap:55px}
+.course-row{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.course-row.reverse img{order:2}
+.course-row img{width:100%;aspect-ratio:1.35;object-fit:cover;border-radius:8px;background:#eee}
+.course-row h2{font-size:30px;line-height:1.15;margin:8px 0 12px}
+.course-row p,.course-row li{font-size:13px;color:var(--muted)}
+.course-row ul{padding-left:18px;margin-bottom:22px}
+.corporate-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.corporate-card a{font-size:12px;font-weight:700}
+
+.contact-grid{display:grid;grid-template-columns:1.5fr .8fr;gap:50px}
+.contact-form label,.registration-form label{display:block;font-size:11px;font-weight:700;margin-bottom:17px}
+.form-two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+input,textarea{width:100%;display:block;border:1px solid #d8d8d8;border-radius:5px;padding:12px;margin-top:6px;outline:none;background:#fff}
+input:focus,textarea:focus{border-color:#111}
+.whatsapp-card{background:#f2f2f0;border-radius:8px;padding:35px;height:max-content;text-align:center}
+.whatsapp{width:55px;height:55px;border-radius:50%;background:#111;color:#fff;display:grid;place-items:center;margin:0 auto 18px;font-weight:800}
+.whatsapp-card h3{margin:0 0 8px}
+.whatsapp-card p{font-size:12px;color:#777;margin-bottom:22px}
+.locations{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.location-card{border:1px solid var(--line);border-radius:8px;padding:15px;background:#fff}
+.map-placeholder{height:180px;background:repeating-linear-gradient(45deg,#eee,#eee 12px,#e4e4e4 12px,#e4e4e4 14px);display:grid;place-items:center;color:#888;font-size:12px;font-weight:700;border-radius:5px}
+.location-card h3{font-size:15px;margin:16px 0 2px}
+.location-card p{font-size:12px;color:#777;margin:0 0 12px}
+
+.registration-layout{max-width:980px}
+.registration-form{border:1px solid #ddd;border-radius:9px;padding:34px;background:#fff}
+.form-section{padding-bottom:30px;margin-bottom:30px;border-bottom:1px solid #e5e5e5}
+.form-section h2{font-size:19px;margin:0 0 20px}
+.select-course{border:1px solid #ddd;border-radius:7px;padding:8px!important;cursor:pointer}
+.select-course input{width:auto;display:inline;margin:0 7px 0 0}
+.select-course img{width:100%;height:120px;object-fit:cover;border-radius:4px;margin:6px 0 9px}
+.select-course span{display:flex;flex-direction:column}
+.select-course strong{font-size:11px;line-height:1.3}
+.select-course small{font-size:9px;color:#777;margin-top:3px}
+.consent{display:flex!important;gap:8px;align-items:center;font-weight:500!important}
+.consent input{width:auto;margin:0}
+.success{margin-top:15px;padding:12px;border-radius:5px;background:#eaf6ed;font-size:12px}
+
+/* ==============================
+   FOOTER
+============================== */
+
+.site-footer{
+  background:#fff;
+  border-top:1px solid var(--line);
+  padding:55px 0;
+}
+
+.footer-content{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.footer-left{
+  display:flex;
+  align-items:center;
+  gap:45px;
+}
+
+
+/* LOGO */
+
+.footer-logo{
+  display:flex;
+  align-items:center;
+  gap:6px;
+  font-weight:800;
+  font-size:15px;
+  white-space:nowrap;
+}
+
+.footer-logo img{
+  width:27px;
+  height:27px;
+  object-fit:contain;
+}
+
+
+/* LINKS */
+
+.footer-nav{
+  display:flex;
+  align-items:center;
+  gap:35px;
+}
+
+.footer-nav a{
+  font-size:13px;
+  color:#777;
+}
+
+.footer-nav a:hover{
+  color:#111;
+}
+
+
+/* SOCIAL MEDIA */
+
+.footer-socials{
+  display:flex;
+  align-items:center;
+}
+
+.social-image{
+  position:relative;
+  width:150px;
+}
+
+.social-image img{
+  display:block;
+  width:100%;
+  height:auto;
+}
+
+.social-link{
+  position:absolute;
+  top:0;
+  bottom:0;
+  width:25%;
+  z-index:2;
+}
+
+.social-tiktok{
+  left:0;
+}
+
+.social-whatsapp{
+  left:25%;
+}
+
+.social-facebook{
+  left:50%;
+}
+
+.social-instagram{
+  left:75%;
+}
+
+/* ==============================
+   FOOTER INFORMATION PAGES
+============================== */
+
+.simple-page{
+  background:#fff;
+  padding:70px 0 100px;
+}
+
+
+/* PAGE HEADING */
+
+.simple-page-heading{
+  max-width:760px;
+  margin-bottom:60px;
+}
+
+.simple-page-heading h1{
+  font-size:clamp(42px,5vw,64px);
+  line-height:1;
+  letter-spacing:-.04em;
+  margin:12px 0 20px;
+}
+
+.simple-page-heading p{
+  font-size:15px;
+  line-height:1.7;
+  color:var(--muted);
+  margin:0;
+}
+
+
+/* ==============================
+   FEATURES PAGE
+============================== */
+
+.features-page-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+
+.simple-feature-card{
+  background:#f4f4f4;
+  border-radius:10px;
+  padding:30px;
+  min-height:190px;
+}
+
+.simple-feature-card h3{
+  font-size:18px;
+  line-height:1.3;
+  margin:0 0 12px;
+}
+
+.simple-feature-card p{
+  font-size:13px;
+  line-height:1.6;
+  color:var(--muted);
+  margin:0;
+}
+
+.simple-page-action{
+  margin-top:40px;
+}
+
+
+/* ==============================
+   LEARN MORE PAGE
+============================== */
+
+.learn-more-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+}
+
+.learn-more-block{
+  border-top:1px solid #ccc;
+  padding-top:25px;
+}
+
+.learn-more-block > span{
+  display:block;
+  font-size:12px;
+  color:#999;
+  margin-bottom:25px;
+}
+
+.learn-more-block h2{
+  font-size:22px;
+  line-height:1.25;
+  margin:0 0 15px;
+}
+
+.learn-more-block p{
+  font-size:13px;
+  line-height:1.6;
+  color:var(--muted);
+  margin:0 0 20px;
+}
+
+.learn-more-block a{
+  font-size:13px;
+  font-weight:700;
+}
+
+.learn-more-contact{
+  margin-top:80px;
+  background:#f3f3f3;
+  padding:45px;
+  border-radius:10px;
+}
+
+.learn-more-contact h2{
+  font-size:28px;
+  margin:0 0 10px;
+}
+
+.learn-more-contact p{
+  color:var(--muted);
+  font-size:14px;
+  line-height:1.6;
+  margin:0 0 25px;
+}
+
+
+/* ==============================
+   SUPPORT PAGE
+============================== */
+
+.support-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+
+.support-card{
+  border:1px solid #ddd;
+  border-radius:10px;
+  padding:30px;
+}
+
+.support-card h3{
+  font-size:19px;
+  margin:0 0 12px;
+}
+
+.support-card p{
+  font-size:13px;
+  line-height:1.6;
+  color:var(--muted);
+  margin:0 0 20px;
+}
+
+.support-card a{
+  font-size:13px;
+  font-weight:700;
+}
+
+.support-whatsapp{
+  margin-top:70px;
+  background:#f3f3f3;
+  padding:35px 40px;
+  border-radius:10px;
+
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:30px;
+}
+
+.support-whatsapp h2{
+  font-size:25px;
+  margin:0 0 6px;
+}
+
+.support-whatsapp p{
+  color:var(--muted);
+  font-size:13px;
+  margin:0;
+}
+
+@media(max-width:900px){
+
+  .main-nav{
+    gap:17px;
+  }
+
+  .hero-grid{
+    gap:30px;
+  }
+
+  .cert-grid,
+  .four-col{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .corporate-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .locations{
+    grid-template-columns:1fr 1fr;
+  }
+
+}
+
+
+@media(max-width:700px){
+
+  .container{
+    width:min(calc(100% - 28px),var(--max));
+  }
+
+  .nav-wrap{
+    height:64px;
+  }
+
+  .menu-toggle{
+    display:block;
+  }
+
+  .main-nav{
+    display:none;
+    position:absolute;
+    left:14px;
+    right:14px;
+    top:70px;
+    background:#fff;
+    border:1px solid #ddd;
+    border-radius:8px;
+    padding:12px;
+    box-shadow:0 12px 30px rgba(0,0,0,.1);
+    flex-direction:column;
+    align-items:stretch;
+    gap:2px;
+  }
+
+  .main-nav.open{
+    display:flex;
+  }
+
+  .main-nav a{
+    padding:12px;
+  }
+
+  .nav-search{
+    width:100%;
+    text-align:center;
+  }
+
+  .nav-register{
+    text-align:center;
+  }
+
+
+  /* MOBILE SEARCH */
+
+  .header-search-panel{
+    position:absolute;
+    top:70px;
+    left:14px;
+    right:14px;
+    width:auto;
+  }
+
+
+  /* HERO */
+
+  .hero{
+    padding:45px 0 55px;
+  }
+
+  .hero-grid{
+    grid-template-columns:1fr;
+    gap:35px;
+  }
+
+  .hero h1{
+    font-size:42px;
+  }
+
+  .hero p{
+    font-size:14px;
+  }
+
+  .hero-actions{
+    flex-wrap:wrap;
+  }
+
+
+  /* GENERAL SECTIONS */
+
+  .section{
+    padding:60px 0;
+  }
+
+  .cert-grid,
+  .four-col,
+  .course-grid,
+  .values-grid,
+  .corporate-grid,
+  .locations,
+  .form-two,
+  .registration-course-grid{
+    grid-template-columns:1fr;
+  }
+
+  .split,
+  .course-row,
+  .contact-grid{
+    grid-template-columns:1fr;
+    gap:30px;
+  }
+
+  .split.reverse-mobile .image-panel{
+    order:-1;
+  }
+
+  .course-row.reverse img{
+    order:0;
+  }
+
+  .course-row h2{
+    font-size:26px;
+  }
+
+  .course-list{
+    gap:60px;
+  }
+
+  .page-hero{
+    padding:45px 0 35px;
+  }
+
+
+  /* FOOTER */
+
+  .footer-content{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:35px;
+  }
+
+  .footer-left{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:25px;
+  }
+
+  .footer-nav{
+    gap:22px;
+    flex-wrap:wrap;
+  }
+
+  .footer-socials{
+    gap:18px;
+  }
+
+/* FOOTER INFORMATION PAGES MOBILE */
+
+.simple-page{
+  padding:50px 0 70px;
+}
+
+.simple-page-heading{
+  margin-bottom:40px;
+}
+
+.simple-page-heading h1{
+  font-size:40px;
+}
+
+.features-page-grid,
+.learn-more-grid,
+.support-grid{
+  grid-template-columns:1fr;
+}
+
+.simple-feature-card{
+  min-height:auto;
+}
+
+.learn-more-contact{
+  margin-top:50px;
+  padding:30px 22px;
+}
+
+.support-whatsapp{
+  margin-top:50px;
+  padding:30px 22px;
+  flex-direction:column;
+  align-items:flex-start;
+}
+
+.support-whatsapp .btn{
+  width:100%;
+}
+
+}
+
+
+@media(max-width:420px){
+
+  .hero h1{
+    font-size:36px;
+  }
+
+  .section-title h2{
+    font-size:28px;
+  }
+
+  .btn{
+    width:100%;
+  }
+
+  .hero-actions{
+    display:grid;
+  }
+
+}
+
+/* Accredited & Trusted By - Infinite Marquee */
+
+.trusted-logo-marquee {
+  width: 100%;
+  overflow: hidden;
+}
+
+.trusted-logo-track {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  animation: trustedMoveRight 25s linear infinite;
+}
+
+.trusted-logo-track img {
+  display: block;
+  width: 1000px;
+  max-width: none;
+  flex-shrink: 0;
+}
+
+@keyframes trustedMoveRight {
+  from {
+    transform: translateX(-50%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
